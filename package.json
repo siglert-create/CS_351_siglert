@@ -14,7 +14,7 @@
     "basic": "serve basic-site",
     "e01": "node exercise01/server.js",
     "p01": "node profexercise01/server.js",
-    "e02": "node exercise02/server.js"
+    "e02": "node exercise02/index.html"
 
   },
   "dependencies": {
