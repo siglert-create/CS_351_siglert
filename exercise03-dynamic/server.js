@@ -4,8 +4,10 @@ const path = require("path");
 
 const server = http.createServer((req, res) => {
     if(req.method === "GET" && req.url === "/") {
+        const filePath = path.join(__dirname, "public", "index.html");
+        console.log("FILE", filePath);
         res.writeHead(200, {
-    "Content-Type": "text/plain"
+        "Content-Type": "text/plain"
     });
     res.end("Home");
     return;
