@@ -16,7 +16,9 @@
     "p01": "node profexercise01/server.js",
      "e02": "serve exercise02",    
     "p02": "serve profexercise02",
-    "e03s": "serve exercise03-static"
+    "e03s": "serve exercise03-static",
+    "a01": "serve assignment01"
+
   },
   "dependencies": {
     "express": "^5.2.1"
