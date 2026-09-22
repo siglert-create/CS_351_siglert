@@ -42,6 +42,10 @@ A static HTML page about movies.
 
 Demonstrates handling a Get request throught client-side code
 
+### exercise03-dynamic
+
+Demonstrates submitting and handling a POST request through a server.
+
 ## Websites
 
 ### profexercise01
