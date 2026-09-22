@@ -38,6 +38,9 @@ const server = http.createServer((req,res) => {
             const firstname = params.get("firstname");
             const birth = params.get("birth");
             const height = params.get("height");
+            const dob = params.get("dob");
+            const dateDOB = new Date(dob);
+            const Year = dateDOB.getFullYear();
             res.writeHead(200, { "Content-Type": "text/html" });
             res.end(`
                 <!DOCTYPE html>
@@ -49,7 +52,7 @@ const server = http.createServer((req,res) => {
                     </head>
                     <body>
                             <h1>The Tale of ${firstname}</h1>
-                            <p>${firstname} was born at a very young age in a ${birth}. Before long, they stood over ${height} feet tall.</p>
+                            <p>${firstname} was born at a very young age in a ${birth} in the year of ${Year}. Before long, they stood over ${height} feet tall.</p>
                         </body>
                     </html>`);
         });
