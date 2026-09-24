@@ -17,7 +17,8 @@
      "e02": "serve exercise02",    
     "p02": "serve profexercise02",
     "e03s": "serve exercise03-static",
-    "e03d": "node exercise03-dynamic/server.js"
+    "e03d": "node exercise03-dynamic/server.js",
+    "a01": "serve assign01"
 
   },
   "dependencies": {
