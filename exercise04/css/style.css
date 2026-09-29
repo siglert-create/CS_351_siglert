@@ -1,8 +1,17 @@
 p{
     color:blue;
-    font: size 18px;
-    font-family:"Times New Roman", fantasy;
+    
 }
 strong{
     font-size:2em;
+}
+body {
+background-image: url("/images/sword.jpg");
+background-repeat: repeat;
+background-size: 320px 180px;
+}
+html{
+    font: size 18px;
+    font-family:"Times New Roman", fantasy;
+    color:red;
 }
