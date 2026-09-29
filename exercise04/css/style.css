@@ -21,3 +21,9 @@ h1,h2, h3, h4, h5, h6{
 footer p{
     font-size:10px;
 }
+
+.robot{
+    color: gray;
+    font-family:"Courier New", 'Courier New', Courier, monospace;
+    font-weight: bold;
+}
