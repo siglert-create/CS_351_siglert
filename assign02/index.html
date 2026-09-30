@@ -6,6 +6,7 @@
         <title>Test</title>
     </head>
     <body>
+        <!-- Need <fieldset> and <legend> -->
         <h1>Enter details:</h1>
         <form action="summary" method="get">
             <div class="form-item">
@@ -19,6 +20,38 @@
             <div class="form-item">                
                 <label for="dob">Date of Birth:</label>
                 <input type="date" id="dob" name="dob" required>                    
+            </div>
+            <div class="form-item">
+                <label>Testing</label><br>
+
+                <input type="radio" name="testing" id="testing" value="test1" required>
+                <label for="testing">Testing</label><br>
+
+                <input type="radio" name="testing" id="testing2" value="test2" required>
+                <label for="testing2">Testing</label><br>
+
+                <input type="radio" name="testing" id="testing3" value="test3" required>
+                <label for="testing3">Testing</label><br>
+            </div>
+            <div class="form-item">
+                <label>Testing</label><br>
+                <input type="checkbox" name="testing" id="test1" value="testing1" required>
+                <label for="test1">Testing</label><br>
+                <input type="checkbox" name="testing" id="test2" value="testing2" required>
+                <label for="test2">Testing</label><br>            
+            </div>
+            <div class="form-item">
+                <label>Testing</label><br>
+                <select name="testing" id="testingselect" required>
+                    <option value="">Select an option</option>
+                    <option value="testselect1">Testing 1</option>
+                    <option value="testselect2">Testing 2</option>
+                    <option value="testselect3">Testing 3</option>
+                </select>
+            </div>
+            <div class="form-item">
+                <label>Testing</label><br>
+                <textarea name="testing" id="testingtextarea" required placeholder="Enter your text here"></textarea>                
             </div>
             <button type="submit">Submit</button>
         </form>
