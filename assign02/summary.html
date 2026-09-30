@@ -15,6 +15,7 @@
             <p id="summary3"></p>
             <p id="summary4"></p>
             <p id="summary5"></p>
+            <p id="summary6"></p>
         </main>
         <script>
             const params = new URLSearchParams(window.location.search);
@@ -29,12 +30,15 @@
             else {
                 document.getElementById("summary4").textContent = `Testing Checkbox: ${testingcheckbox}`;
             }
+            const testingselect = params.get("testingselect");
+            const testingtextarea = params.get("testingtextarea");
 
             document.getElementById("summary1").textContent = `Your Name: ${fullname}`;
             document.getElementById("summary").textContent = `Email: ${email}`;
             document.getElementById("summary2").textContent = `Date of Birth: ${dob}`;
             document.getElementById("summary3").textContent = `Testing: ${testing}`;            
-            
+            document.getElementById("summary5").textContent = `Testing Select: ${testingselect}`;
+            document.getElementById("summary6").textContent = `Testing Textarea: ${testingtextarea}`;
 
         </script>
     </body>
