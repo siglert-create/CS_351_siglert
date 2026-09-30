@@ -6,6 +6,36 @@
         <title>Summary</title>
     </head>
     <body>
-        
+        <header>
+            <h1 id="summary1"></h1>
+        </header>
+        <main>            
+            <p id="summary"></p>     
+            <p id="summary2"></p>
+            <p id="summary3"></p>
+            <p id="summary4"></p>
+            <p id="summary5"></p>
+        </main>
+        <script>
+            const params = new URLSearchParams(window.location.search);
+            const fullname = params.get("fullname");
+            const email = params.get("email");
+            const dob = params.get("dob");       
+            const testing = params.get("testing");
+            const testingcheckbox = params.getAll("testingcheckbox");
+            if (testingcheckbox.length === 0){
+                document.getElementById("summary4").textContent = `Testing Checkbox: No options selected`;
+            }
+            else {
+                document.getElementById("summary4").textContent = `Testing Checkbox: ${testingcheckbox}`;
+            }
+
+            document.getElementById("summary1").textContent = `Your Name: ${fullname}`;
+            document.getElementById("summary").textContent = `Email: ${email}`;
+            document.getElementById("summary2").textContent = `Date of Birth: ${dob}`;
+            document.getElementById("summary3").textContent = `Testing: ${testing}`;            
+            
+
+        </script>
     </body>
 </html>
