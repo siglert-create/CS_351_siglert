@@ -35,3 +35,10 @@ footer p{
 .robot.warning{
     color: orange;
 }
+h3:hover{
+    font-style: italic;
+}
+p::first-letter{
+    color: green;
+    font-family: Georgia, serif;
+}
