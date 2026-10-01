@@ -23,7 +23,7 @@ footer p{
 }
 
 .robot{
-    color: gray;
+    color: orange;
     font-family:"Courier New", 'Courier New', Courier, monospace;
     font-weight: bold;
 }
@@ -33,5 +33,5 @@ footer p{
     font-size: 3em;
 }
 .robot.warning{
-    color: blue;
+    color: orange;
 }

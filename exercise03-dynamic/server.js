@@ -5,7 +5,11 @@ const path = require("path");
 const server = http.createServer((req,res) => {
     console.log("URL:", req.url);
 
-    if(req.method === "GET" && req.url === "/") {
+    if(req.method === "GET" ) {
+        let urlpath= req.url;
+        if(urlpath === "/") {
+            urlpath = "/index.html";
+        }
         const filepath = path.join(__dirname, "public", "index.html");
         console.log("FILE:", filepath);
         fs.readFile(filepath, (err,data) => {
@@ -15,8 +19,15 @@ const server = http.createServer((req,res) => {
                 res.end("500 Server Error");
                 return;
             }
+            let contentType = "text/html";
+            if(urlpath.endsWith(".html")) {
+                contentType = "text/html";
+            }
+            else if(urlpath.endsWith(".css")) {
+                contentType = "text/css";
+            }
 
-            res.writeHead(200, { "Content-Type": "text/html" });
+            res.writeHead(200, { "Content-Type": contentType });
             res.end(data);
         });  
 
@@ -25,23 +36,7 @@ const server = http.createServer((req,res) => {
 
         return;
     }
-     else if(req.method === "GET" && req.url === "/css/style.css") {
-        const filepath = path.join(__dirname, "public", req.url);
-        console.log("FILE:", filepath);
-        fs.readFile(filepath, (err,data) => {
-            if(err) {
-                console.log("ERROR:", err.message);
-                res.writeHead(500, { "Content-Type": "text/plain" });
-                res.end("500 Server Error");
-                return;
-            }
 
-            res.writeHead(200, { "Content-Type": "text/css" });
-            res.end(data);
-        });  
-
-        return;
-    }
     else if(req.method === "POST" && req.url === "/story") {
         let body = "";
 
