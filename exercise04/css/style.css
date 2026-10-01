@@ -30,8 +30,8 @@ footer p{
 .warning{
     font-weight: bold;
     font-style: italic;
-    font-size: 1em;
+    font-size: 3em;
 }
 .robot.warning{
-    color: gray;
+    color: blue;
 }
