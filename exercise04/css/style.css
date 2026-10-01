@@ -27,3 +27,11 @@ footer p{
     font-family:"Courier New", 'Courier New', Courier, monospace;
     font-weight: bold;
 }
+.warning{
+    font-weight: bold;
+    font-style: italic;
+    font-size: 1em;
+}
+.robot.warning{
+    color: gray;
+}
