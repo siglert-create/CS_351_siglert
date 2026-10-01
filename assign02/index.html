@@ -3,43 +3,53 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Test</title>
+        <title>Create Account</title>
     </head>
-    <body>
-        <!-- Need <fieldset> and <legend> -->
-        <h1>Enter details:</h1>
+    <body>        
+        <h1>Create Account</h1>
         <form action="summary.html" method="get">
             <div class="form-item">
-                <label for="name">First Name & Last Name:</label>
-                <input type="text" name="fullname" id="fullname" required placeholder="John Doe">
+                <label for="Username">Enter Username:</label>
+                <input type="text" name="Username" id="Username" required placeholder="John Doe" minlength="3" maxlength="20">
             </div>
-            <div class="form-item">
-                <label for="email">Email:</label>
-                <input type="email" name="email" id="email" required placeholder="name@example.com">
-            </div>
-            <div class="form-item">                
-                <label for="dob">Date of Birth:</label>
-                <input type="date" id="dob" name="dob" required>                    
-            </div>
-            <div class="form-item">
-                <label>Testing</label><br>
+            <fieldset>
+                <legend>Personal Information</legend>
+                <div class="form-item">
+                    <label for="email">Enter your Email:</label>
+                    <input type="email" name="email" id="email" required placeholder="name@example.com">
+                </div>
+                <div class="form-item">                
+                    <label for="dob">Enter Date of Birth:</label>
+                    <input type="date" id="dob" name="dob" required>                    
+                </div>
+                <div class="form-item">
+                    <label for="Phone#">Enter your Phone Number:</label>
+                    <input type="tel" name="Phone#" id="Phone#" placeholder="123-456-7890" required pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"><br>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Subscription Plan</legend>
+                <div class="form-item">
+                    <label>What Subscription Plan?</label><br>
+                    <input type="radio" name="Subscription" id="free" value="Free Plan" required>
+                    <label for="free">Free Plan</label><br>
 
-                <input type="radio" name="testing" id="testing" value="test1" required>
-                <label for="testing">Testing</label><br>
+                    <input type="radio" name="Subscription" id="$5.00 a month" value="$5.00 a month" required>
+                    <label for="$5.00 a month">$5.00 a month</label><br>
 
-                <input type="radio" name="testing" id="testing2" value="test2" required>
-                <label for="testing2">Testing</label><br>
-
-                <input type="radio" name="testing" id="testing3" value="test3" required>
-                <label for="testing3">Testing</label><br>
-            </div>
+                    <input type="radio" name="Subscription" id="$20.00 a month" value="$20.00 a month" required>
+                    <label for="$20.00 a month">$20.00 a month</label><br>
+                </div>
             <div class="form-item">
-                <label>Testing</label><br>
-                <input type="checkbox" name="testingcheckbox" id="test1" value="testing1">
-                <label for="test1">Testing</label><br>
-                <input type="checkbox" name="testingcheckbox" id="test2" value="testing2">
-                <label for="test2">Testing</label><br>            
+                <label>Subscription Addons:</label><br>
+                <input type="checkbox" name="Addons" id="Adfree" value="Ad Free Experience">
+                <label for="Adfree">Ad Free Experience +$2.00</label><br>
+                <input type="checkbox" name="Addons" id="AI" value="AI Assistant">
+                <label for="AI">AI Assistant +$5.00</label><br>            
             </div>
+        </fieldset>
+        <fieldset>
+            <legend>Testing</legend>
             <div class="form-item">
                 <label for="testingselect">Testing</label><br>
                 <select name="testingselect" id="testingselect" required>
@@ -50,8 +60,9 @@
             </div>
             <div class="form-item">
                 <label>Testing</label><br>
-                <textarea name="testingtextarea" id="testingtextarea" required placeholder="Enter your text here"></textarea>                
+                <textarea name="testingtextarea" id="testingtextarea" placeholder="Enter your text here"></textarea>                
             </div>
+            </fieldset>
             <button type="submit">Submit</button>
         </form>
     </body>

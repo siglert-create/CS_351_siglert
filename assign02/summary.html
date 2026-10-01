@@ -7,38 +7,42 @@
     </head>
     <body>
         <header>
-            <h1 id="summary1"></h1>
+            <h1 id="summary"></h1>
         </header>
         <main>            
-            <p id="summary"></p>     
+            <p id="summary1"></p>     
             <p id="summary2"></p>
             <p id="summary3"></p>
             <p id="summary4"></p>
             <p id="summary5"></p>
             <p id="summary6"></p>
+            <p id="summary7"></p>
+            
         </main>
         <script>
             const params = new URLSearchParams(window.location.search);
-            const fullname = params.get("fullname");
+            const Username = params.get("Username");
             const email = params.get("email");
+            const phone = params.get("Phone#");
             const dob = params.get("dob");       
-            const testing = params.get("testing");
-            const testingcheckbox = params.getAll("testingcheckbox");
-            if (testingcheckbox.length === 0){
-                document.getElementById("summary4").textContent = `Testing Checkbox: No options selected`;
+            const Subscription = params.get("Subscription");
+            const Addons = params.getAll("Addons");
+            if (Addons.length === 0){
+                document.getElementById("summary5").textContent = `Subscription Addons: No options selected`;
             }
             else {
-                document.getElementById("summary4").textContent = `Testing Checkbox: ${testingcheckbox}`;
+                document.getElementById("summary5").textContent = `Subscription Addons: ${Addons.join(" & ")}`;
             }
             const testingselect = params.get("testingselect");
             const testingtextarea = params.get("testingtextarea");
 
-            document.getElementById("summary1").textContent = `Your Name: ${fullname}`;
-            document.getElementById("summary").textContent = `Email: ${email}`;
-            document.getElementById("summary2").textContent = `Date of Birth: ${dob}`;
-            document.getElementById("summary3").textContent = `Testing: ${testing}`;            
-            document.getElementById("summary5").textContent = `Testing Select: ${testingselect}`;
-            document.getElementById("summary6").textContent = `Testing Textarea: ${testingtextarea}`;
+            document.getElementById("summary").textContent = `Your Name: ${Username}`;
+            document.getElementById("summary1").textContent = `Email: ${email}`;
+            document.getElementById("summary2").textContent = `Phone Number: ${phone}`;
+            document.getElementById("summary3").textContent = `Date of Birth: ${dob}`;
+            document.getElementById("summary4").textContent = `Subscription: ${Subscription}`;
+            document.getElementById("summary6").textContent = `Testing Select: ${testingselect}`;
+            document.getElementById("summary7").textContent = `Testing Textarea: ${testingtextarea}`;
 
         </script>
     </body>
