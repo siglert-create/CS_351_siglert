@@ -7,7 +7,7 @@
     </head>
     <body>        
         <h1>Create Account</h1>
-        <form action="summary.html" method="get">
+        <form action="summary" method="get">
             <div class="form-item">
                 <label for="Username">Enter Username:</label>
                 <input type="text" name="Username" id="Username" required placeholder="John Doe" minlength="3" maxlength="20">
@@ -31,14 +31,14 @@
                 <legend>Subscription Plan</legend>
                 <div class="form-item">
                     <label>What Subscription Plan?</label><br>
-                    <input type="radio" name="Subscription" id="free" value="Free Plan" required>
-                    <label for="free">Free Plan</label><br>
+                    <input type="radio" name="Subscription" id="planFree" value="Free Plan" required>
+                    <label for="planFree">Free Plan</label><br>
 
-                    <input type="radio" name="Subscription" id="$5.00 a month" value="$5.00 a month" required>
-                    <label for="$5.00 a month">$5.00 a month</label><br>
+                    <input type="radio" name="Subscription" id="plan5" value="$5.00 a month" required>
+                    <label for="plan5">$5.00 a month</label><br>
 
-                    <input type="radio" name="Subscription" id="$20.00 a month" value="$20.00 a month" required>
-                    <label for="$20.00 a month">$20.00 a month</label><br>
+                    <input type="radio" name="Subscription" id="plan20" value="$20.00 a month" required>
+                    <label for="plan20">$20.00 a month</label><br>
                 </div>
             <div class="form-item">
                 <label>Subscription Addons:</label><br>
@@ -49,18 +49,18 @@
             </div>
         </fieldset>
         <fieldset>
-            <legend>Testing</legend>
+            <legend>Additional Information</legend>
             <div class="form-item">
-                <label for="testingselect">Testing</label><br>
-                <select name="testingselect" id="testingselect" required>
-                    <option value="testselect1">Testing 1</option>
-                    <option value="testselect2">Testing 2</option>
-                    <option value="testselect3">Testing 3</option>                    
+                <label for="contactmethod">Preferred Contact Method:</label><br>
+                <select name="contactmethod" id="contactmethod" required>
+                    <option value="Email">Email</option>
+                    <option value="Phone">Phone</option>
+                    <option value="Both">Both</option>                    
                 </select>
             </div>
             <div class="form-item">
-                <label>Testing</label><br>
-                <textarea name="testingtextarea" id="testingtextarea" placeholder="Enter your text here"></textarea>                
+                <label>Additional Comments:</label><br>
+                <textarea name="comments" id="comments" placeholder="Enter your comments here"></textarea>                
             </div>
             </fieldset>
             <button type="submit">Submit</button>

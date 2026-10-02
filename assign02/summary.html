@@ -37,16 +37,16 @@
             else {
                 document.getElementById("addonsoutput").textContent = `Subscription Addons: ${Addons.join(" & ")}`;
             }
-            const testingselect = params.get("testingselect");
-            const testingtextarea = params.get("testingtextarea");
+            const contactmethod = params.get("contactmethod");
+            const comments = params.get("comments");
 
             document.getElementById("useroutput").textContent = `Your Name: ${Username}`;
             document.getElementById("emailoutput").textContent = `Email: ${email}`;
             document.getElementById("phoneoutput").textContent = `Phone Number: ${phone}`;
             document.getElementById("doboutput").textContent = `Date of Birth: ${dob}`;
             document.getElementById("subscriptionoutput").textContent = `Subscription: ${Subscription}`;
-            document.getElementById("summary6").textContent = `Testing Select: ${testingselect}`;
-            document.getElementById("summary7").textContent = `Testing Textarea: ${testingtextarea}`;
+            document.getElementById("summary6").textContent = `Contact Method: ${contactmethod}`;
+            document.getElementById("summary7").textContent = `Comments: ${comments}`;
 
         </script>
     </body>
