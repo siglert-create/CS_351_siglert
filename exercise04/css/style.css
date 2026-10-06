@@ -1,0 +1,57 @@
+p{
+    color:blue;
+    
+}
+strong{
+    font-size:2em;
+}
+body {
+background-image: url("/images/sword.jpg");
+background-repeat: repeat;
+background-size: 320px 180px;
+}
+html{
+    font: size 18px;
+    font-family:"Times New Roman", fantasy;
+    color:red;
+}
+h1,h2, h3, h4, h5, h6{
+    font-family: Georgia, serif;
+}
+footer p{
+    font-size:10px;
+}
+
+.robot{
+    color: orange;
+    font-family:"Courier New", 'Courier New', Courier, monospace;
+    font-weight: bold;
+}
+.warning{
+    font-weight: bold;
+    font-style: italic;
+    font-size: 3em;
+}
+.robot.warning{
+    color: orange;
+}
+h3:hover{
+    font-style: italic;
+}
+p::first-letter{
+    color: green;
+    font-family: Georgia, serif;
+}
+*,
+*::before,
+*::after {
+    /*border: 5px solid black;*/
+    box-sizing: border-box;
+    /*display:inline;   */
+}
+header{
+    width: 450px;
+    border: 2px dashed black;
+    padding: 20px;
+    margin:5px;
+}

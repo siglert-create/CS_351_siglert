@@ -46,6 +46,10 @@ Demonstrates handling a Get request throught client-side code
 
 Demonstrates submitting and handling a POST request through a server.
 
+### exercise04
+
+Demonstrates adding CSS 
+
 ### assign01
 Created a basic website about Game development with 3 webpages  
 
