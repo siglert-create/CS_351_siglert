@@ -28,7 +28,7 @@ npx serve basic-site
 
 The website should then be accessible at [localhost:3000](http://localhost:3000).
 
-## Website
+## Websites
 
 ### exercise01
 
@@ -57,7 +57,6 @@ Created a basic website about Game development with 3 webpages
 
 Created a basic account website that takes the info from one page to another page
 
-## Websites
 
 ### profexercise01
 
