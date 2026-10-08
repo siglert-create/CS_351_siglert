@@ -28,7 +28,7 @@ npx serve basic-site
 
 The website should then be accessible at [localhost:3000](http://localhost:3000).
 
-## Website
+## Websites
 
 ### exercise01
 
@@ -48,8 +48,6 @@ Demonstrates submitting and handling a POST request through a server.
 
 ### assign01
 Created a basic website about Game development with 3 webpages  
-
-## Websites
 
 ### profexercise01
 
