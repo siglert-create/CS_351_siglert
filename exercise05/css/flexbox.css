@@ -1,12 +1,12 @@
 .cards {
-display: flex;
-flex-direction: row;
-gap: 5px;
-justify-content: space-between;
-align-items: flex-start;
-/* flex-wrap: wrap; */
-align-content: space-between;
-height: 1000px;
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    justify-content: space-between;
+    align-items: flex-start;
+    /* flex-wrap: wrap; */
+    align-content: space-between;
+    height: 1000px;
 }
 .card {
     margin: 0px;
@@ -19,4 +19,18 @@ height: 1000px;
 .card.special{
     flex-grow: 2;
     flex-shrink: 2;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+}
+.navbar a {
+    margin-right: 0;
+}
+.nav-links, .nav-actions {
+    display: flex;
+    gap: 1rem;
+}
+.nav-actions {
+    margin-left: auto;
 }
