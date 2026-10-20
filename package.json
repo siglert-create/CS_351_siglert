@@ -21,7 +21,8 @@
     "a01": "serve assign01",
     "a02": "serve assign02",
     "e04": "serve exercise04",
-    "e05": "serve exercise05"
+    "e05": "serve exercise05",
+    "e06": "serve exercise06"
 
   },
   "dependencies": {
