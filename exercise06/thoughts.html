@@ -11,15 +11,32 @@
         <header>
             <h1>Thoughts</h1>
         </header>
-        <main>   
+        <main>
+            <script type="module">
+                import { greet, MODULE_OATMEAL } from "./js/utils.js";
+                const params = new URLSearchParams(window.location.search);
+                let fullName = params.get("name");
+                console.log(greet(fullName));
+                console.log("Module oatmeal from module:", MODULE_OATMEAL);
+            </script>
+            <script type="module">
+
+                //console.log("fullName in internal module:", fullName);
+                console.log("Classic oatmeal from module:", CLASSIC_OATMEAL);
+            </script>
             <script>
-                console.log("Thoughts BEFORE:", 
-                    document.getElementById("thoughts"));
+                //console.log("fullName in classic:", fullName);
+                let thoughtsElement = document.getElementById("thoughts");
+
+                console.log("Mystery before:", mystery);
+                var mystery ="The butler did it!";
+                console.log("Mystery after:", mystery);
             </script>
             <p id="thoughts"></p>
             <script>
-                console.log("Thoughts AFTER:", 
-                    document.getElementById("thoughts"));
+                console.log("Thoughts BEFORE:", document.getElementById("thoughts"));
+                thoughtsElement = document.getElementById("thoughts");        
+                console.log("Thoughts AFTER:", document.getElementById("thoughts"));
             </script>
         </main>
     </body>
