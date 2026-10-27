@@ -50,7 +50,12 @@ Demonstrates submitting and handling a POST request through a server.
 
 Demonstrates adding CSS 
 
+### exercise05
+
+Experiments with different CSS layouts.
+
 ### assign01
+
 Created a basic website about Game development with 3 webpages  
 
 ### assign02

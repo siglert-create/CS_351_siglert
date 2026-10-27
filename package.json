@@ -20,7 +20,8 @@
     "e03d": "node exercise03-dynamic/server.js",
     "a01": "serve assign01",
     "a02": "serve assign02",
-    "e04": "serve exercise04"
+    "e04": "serve exercise04",
+    "e05": "serve exercise05"
 
   },
   "dependencies": {
