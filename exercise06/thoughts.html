@@ -23,6 +23,10 @@
                 console.log("Age Before:", age, typeof age);
                 age =Number(age);
                 console.log("Age After:", age, typeof age);
+                let ancientString ="";
+                if (age > 200){
+                    ancientString = "YOU ARE ANCIENT.";
+                }
 
                 let height = params.get("height");
                 console.log("Height :", height, typeof height);
@@ -32,7 +36,8 @@
                 
                 let birthString = fullName + " was born in " + yearOfBirth + ".";
 
-                document.getElementById("thoughts").textContent = birthString;
+                 document.getElementById("thoughts").textContent
+                 = birthString + ancientString;
             </script>
             <script type="module">
 
