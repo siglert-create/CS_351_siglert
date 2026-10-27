@@ -36,8 +36,18 @@
                 
                 let birthString = fullName + " was born in " + yearOfBirth + ".";
 
-                 document.getElementById("thoughts").textContent
-                 = birthString + ancientString;
+                
+
+                const terms = params.get("terms");
+                console.log("Terms:", terms);
+
+                let termsString = "";
+                if (terms ==null){
+                    termsString = "You did not agree to the terms and conditions.";
+                }
+
+
+                document.getElementById("thoughts").textContent= birthString + ancientString + termsString; 
             </script>
             <script type="module">
 
