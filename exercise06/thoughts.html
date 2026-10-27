@@ -16,11 +16,17 @@
                 import { greet, MODULE_OATMEAL } from "./js/utils.js";
                 const params = new URLSearchParams(window.location.search);
                 let fullName = params.get("name");
+                let age = params.get("age");
+                let height = params.get("height");
+                const terms = params.get("terms");
+                
+                fullName = fullName.trim();
                 fullName = fullName || "Guest";
+
                 console.log(greet(fullName));
                 console.log("Module oatmeal from module:", MODULE_OATMEAL);
 
-                let age = params.get("age");
+                
                 console.log("Age Before:", age, typeof age);
                 age =Number(age);
                 console.log("Age After:", age, typeof age);
@@ -29,7 +35,7 @@
                     ancientString = "YOU ARE ANCIENT.";
                 }
 
-                let height = params.get("height");
+                
                 console.log("Height :", height, typeof height);
 
                 const currentYear = new Date().getFullYear();
@@ -39,7 +45,7 @@
 
                 
 
-                const terms = params.get("terms");
+                
                 console.log("Terms:", terms);
 
                 let remString = "";
