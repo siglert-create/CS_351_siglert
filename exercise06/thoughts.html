@@ -41,13 +41,18 @@
                 const terms = params.get("terms");
                 console.log("Terms:", terms);
 
+                let remString = "";
+                if (yearOfBirth >= 1300 && yearOfBirth <= 1500){
+                    remString = "You were born in the Renaissance period.";
+                }
+
                 let termsString = "";
                 if (terms ==null){
                     termsString = "You did not agree to the terms and conditions.";
                 }
 
 
-                document.getElementById("thoughts").textContent= birthString + ancientString + termsString; 
+                document.getElementById("thoughts").textContent= birthString + ancientString + termsString + remString; 
             </script>
             <script type="module">
 
