@@ -19,7 +19,8 @@
                 let age = params.get("age");
                 let height = params.get("height");
                 const terms = params.get("terms");
-                
+                const isshouting = params.has("shouting");
+
                 fullName = fullName.trim();
                 fullName = fullName || "Guest";
 
@@ -57,9 +58,12 @@
                 if (terms ==null){
                     termsString = "You did not agree to the terms and conditions.";
                 }
+                let finalString = birthString + ancientString + termsString + remString;
+                if (isshouting){
+                    finalString = finalString.toUpperCase();
+                }
 
-
-                document.getElementById("thoughts").textContent= birthString + ancientString + termsString + remString; 
+                document.getElementById("thoughts").textContent= finalString;
             </script>
             <script type="module">
 
