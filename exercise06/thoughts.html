@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport"
+                content="width=device-width, initial-scale=1.0">
+        <title>Thoughts</title>
+        <script src="js/classic.js" defer></script>
+    </head>
+    <body>
+        <header>
+            <h1>Thoughts</h1>
+        </header>
+        <main>
+            <script type="module">
+                import { greet, MODULE_OATMEAL } from "./js/utils.js";
+                const params = new URLSearchParams(window.location.search);
+                let fullName = params.get("name");
+                let age = params.get("age");
+                let height = params.get("height");
+                const terms = params.get("terms");
+                const isshouting = params.has("shouting");
+
+                fullName = fullName.trim();
+                fullName = fullName || "Guest";
+                const spaceIndex = fullName.indexOf(" ");
+                if (spaceIndex != -1){
+                    const first =fullName.slice(0, spaceIndex);
+                    const last = fullName.slice(spaceIndex + 1).trim();
+                    fullName =`${first} of House ${last}`;
+                }
+
+                console.log(greet(fullName));
+                console.log("Module oatmeal from module:", MODULE_OATMEAL);
+
+                
+                console.log("Age Before:", age, typeof age);
+                age =Number(age);
+                console.log("Age After:", age, typeof age);
+                let ancientString ="";
+                if (age > 200){
+                    ancientString = "YOU ARE ANCIENT.";
+                }
+
+                
+                console.log("Height :", height, typeof height);
+
+                const currentYear = new Date().getFullYear();
+                let yearOfBirth = currentYear - age;
+                
+                let birthString = fullName + " was born in " + yearOfBirth + ".";
+
+                
+
+                
+                console.log("Terms:", terms);
+
+                let remString = "";
+                if (yearOfBirth >= 1300 && yearOfBirth <= 1500){
+                    remString = "You were born in the Renaissance period.";
+                }
+
+                let termsString = "";
+                if (terms ==null){
+                    termsString = "You did not agree to the terms and conditions.";
+                }
+                let finalString = birthString + ancientString + termsString + remString;
+                if (isshouting){
+                    finalString = finalString.toUpperCase();
+                }
+
+                document.getElementById("thoughts").textContent= finalString;
+            </script>
+            <script type="module">
+
+                //console.log("fullName in internal module:", fullName);
+                console.log("Classic oatmeal from module:", CLASSIC_OATMEAL);
+            </script>
+            <script>
+                //console.log("fullName in classic:", fullName);
+                let thoughtsElement = document.getElementById("thoughts");
+
+                console.log("Mystery before:", mystery);
+                var mystery ="The butler did it!";
+                console.log("Mystery after:", mystery);
+            </script>
+            <p id="thoughts"></p>
+            <script>
+                console.log("Thoughts BEFORE:", document.getElementById("thoughts"));
+                thoughtsElement = document.getElementById("thoughts");        
+                console.log("Thoughts AFTER:", document.getElementById("thoughts"));
+            </script>
+        </main>
+    </body>
+</html>
