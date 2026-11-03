@@ -13,61 +13,62 @@
         </header>
         <main>
             <script type="module">
-                import { greet, MODULE_OATMEAL } from "./js/utils.js";
+                import {greet,
+                        MODULE_OATMEAL,
+                        processFullName,
+                        calculateBirthYear,
+                        checkInRenaissance} from "./js/utils.js";
+
                 const params = new URLSearchParams(window.location.search);
                 let fullName = params.get("name");
                 let age = params.get("age");
                 let height = params.get("height");
                 const terms = params.get("terms");
-                const isshouting = params.has("shouting");
+                const isShouting = params.has("shouting");
 
-                fullName = fullName.trim();
-                fullName = fullName || "Guest";
-                const spaceIndex = fullName.indexOf(" ");
-                if (spaceIndex != -1){
-                    const first =fullName.slice(0, spaceIndex);
-                    const last = fullName.slice(spaceIndex + 1).trim();
-                    fullName =`${first} of House ${last}`;
-                }
+                // Process full name
+                fullName = processFullName(fullName);
 
                 console.log(greet(fullName));
-                console.log("Module oatmeal from module:", MODULE_OATMEAL);
-
                 
-                console.log("Age Before:", age, typeof age);
-                age =Number(age);
-                console.log("Age After:", age, typeof age);
-                let ancientString ="";
-                if (age > 200){
-                    ancientString = "YOU ARE ANCIENT.";
+                // Age calculations                
+                console.log("Age before:", age, typeof age);
+                age = Number(age);
+                console.log("Age after:", age, typeof age);
+
+                let yearOfBirth = calculateBirthYear(age);
+                let birthString = fullName + " was born in " 
+                                    + yearOfBirth + ".";
+
+                let ancientString = "";
+                if(age > 200) {
+                    ancientString = "  JEEPERS, YOU'RE ANCIENT.";
                 }
 
-                
-                console.log("Height :", height, typeof height);
-
-                const currentYear = new Date().getFullYear();
-                let yearOfBirth = currentYear - age;
-                
-                let birthString = fullName + " was born in " + yearOfBirth + ".";
-
-                
-
-                
-                console.log("Terms:", terms);
-
-                let remString = "";
-                if (yearOfBirth >= 1300 && yearOfBirth <= 1500){
-                    remString = "You were born in the Renaissance period.";
+                let renString = "";
+                if(checkInRenaissance(yearOfBirth)) {
+                    renString = "  You are born in the Renaissance.";
                 }
+
+                // Check height                
+                console.log("Height:", height, typeof height);
+
+                // Check terms 
+                console.log("terms:", terms);
 
                 let termsString = "";
-                if (terms ==null){
-                    termsString = "You did not agree to the terms and conditions.";
+                if(terms == null) {
+                    termsString = "  Aw man, there goes my retirement.";
                 }
-                let finalString = birthString + ancientString + termsString + remString;
-                if (isshouting){
+
+                // Compile final output
+                let finalString = birthString + ancientString + termsString + renString;
+                if(isShouting) {
                     finalString = finalString.toUpperCase();
                 }
+                
+                document.getElementById("thoughts").textContent
+                 = finalString;
 
                 document.getElementById("thoughts").textContent= finalString;
             </script>
