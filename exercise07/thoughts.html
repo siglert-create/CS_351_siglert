@@ -5,15 +5,15 @@
         <meta name="viewport"
                 content="width=device-width, initial-scale=1.0">
         <title>Thoughts</title>
-        <script src="js/classic.js" defer></script>
+        <script src="js/classic.js"></script>
     </head>
     <body>
         <header>
             <h1>Thoughts</h1>
         </header>
-        <main>
+        <main>   
             <script type="module">
-                import * as utils from "./js/utils.js";
+                import * as util from "./js/utils.js";
 
                 const params = new URLSearchParams(window.location.search);
                 let fullName = params.get("name");
@@ -21,71 +21,79 @@
                 let height = params.get("height");
                 const terms = params.get("terms");
                 const isShouting = params.has("shouting");
-
+              
                 // Process full name
-                fullName = utils.processFullName(fullName);
-
-                console.log(utils.greet(fullName));
+                fullName = util.processFullName(fullName);
+                console.log(util.greet(fullName));
                 
                 // Age calculations                
                 console.log("Age before:", age, typeof age);
                 age = Number(age);
                 console.log("Age after:", age, typeof age);
 
-                let yearOfBirth = utils.calculateBirthYear(age);
-                let birthString = fullName + " was born in " 
-                                    + yearOfBirth + ".";
-
-                let ancientString = "";
-                if(age > 200) {
-                    ancientString = "  JEEPERS, YOU'RE ANCIENT.";
+                let yearOfBirth = util.calculateBirthYear(age);
+                
+                const person = {
+                    name: fullName,
+                    age: Number(age),
+                    yearOfBirth,
+                    termsAccepted: params.has("terms"),
                 }
 
-                let renString = "";
-                if(utils.checkInRenaissance(yearOfBirth)) {
-                    renString = "  You are born in the Renaissance.";
+                function buildThoughts(person, shouting) {
+                    let birthString = person.name + " was born in " 
+                                    + person.yearOfBirth + ".";
+
+                    let ancientString = "";
+                    if(person.age > 200) {
+                        ancientString = "  JEEPERS, YOU'RE ANCIENT.";
+                    }
+
+                    let renString = "";
+                    if(util.checkInRenaissance(person.yearOfBirth)) {
+                        renString = "  You are born in the Renaissance.";
+                    }
+                    
+                    let termsString = "";
+                    if(!person.termsAccepted) {
+                        termsString = "  Aw man, there goes my retirement.";
+                    }
+
+                    // Compile final output
+                    let finalString = birthString + ancientString + termsString + renString;
+                    if(shouting) {
+                        finalString = finalString.toUpperCase();
+                    }
+
+                    return finalString;
                 }
-
-                // Check height                
-                console.log("Height:", height, typeof height);
-
-                // Check terms 
-                console.log("terms:", terms);
-
-                let termsString = "";
-                if(terms == null) {
-                    termsString = "  Aw man, there goes my retirement.";
-                }
-
-                // Compile final output
-                let finalString = birthString + ancientString + termsString + renString;
-                if(isShouting) {
-                    finalString = finalString.toUpperCase();
-                }
+              
                 
                 document.getElementById("thoughts").textContent
-                 = finalString;
+                 = buildThoughts(person, isShouting);
 
-                document.getElementById("thoughts").textContent= finalString;
             </script>
+
             <script type="module">
-
                 //console.log("fullName in internal module:", fullName);
-                console.log("Classic oatmeal from module:", utils.MODULE_OATMEAL);
+                console.log("Classic oatmeal from module:", CLASSIC_OATMEAL);
             </script>
-            <script>
-                //console.log("fullName in classic:", fullName);
-                let thoughtsElement = document.getElementById("thoughts");
 
+            <script> 
+                console.log("Classic oatmeal from classic:", CLASSIC_OATMEAL);
+                //console.log("fullName in classic:", fullName);
+            
+                let thoughtElement = document.getElementById("thoughts");          
+                                
                 console.log("Mystery before:", mystery);
-                var mystery ="The butler did it!";
+                var mystery = "The butler did it.";
                 console.log("Mystery after:", mystery);
             </script>
             <p id="thoughts"></p>
             <script>
-                console.log("Thoughts BEFORE:", document.getElementById("thoughts"));
-                thoughtsElement = document.getElementById("thoughts");        
-                console.log("Thoughts AFTER:", document.getElementById("thoughts"));
+                console.log("Thoughts BEFORE:", thoughtElement); 
+                thoughtElement = document.getElementById("thoughts");
+                console.log("Thoughts AFTER:", thoughtElement);
             </script>
         </main>
     </body>
