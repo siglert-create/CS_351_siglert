@@ -71,15 +71,22 @@
                     },
 
                     toggleShouting() {
-                        isShouting = !isShouting;
+                         console.log("this in toggleShouting:", this);
+                        this.isShouting = !this.isShouting;
                         this.render();
                     }
                 }
 
                 thoughtsView.render();
 
-            </script>
+                const shoutingCheckbox = document.getElementById("toggleShouting");
+                shoutingCheckbox.addEventListener(
+                    "click", 
+                    thoughtsView.toggleShouting.bind(thoughtsView)
+                );
 
+            </script>
+            <button id="toggleShouting" type="button">Toggle Shouting</button>
             <p id="thoughts"></p>            
         </main>
     </body>
