@@ -13,17 +13,19 @@
         </script> 
     </head>
     <body>
-        <main>
-            <nav>
-                <a href="index.html">Home</a>
-                <a href="summary.html">Account</a>
-            </nav>        
-            <h2>Create Account</h2>
+        <header>
+            <h1>Create Account</h1>
+            <nav class="navbar">                
+                    <a href="index.html">Home</a>              
+                    <a href="summary.html">Account Summary</a>
+            </nav>
+        </header>
+        <main>                  
             <form action="summary" method="get">
                 <fieldset>
                     <legend>Account Information</legend>
                     <div class="form-item">
-                        <label for="Username">Enter Username:</label>s                    
+                        <label for="Username">Enter Username:</label>                   
                         <input type="text" name="Username" id="Username" required placeholder="John Doe" minlength="3" maxlength="20">
                     </div>
                     <div class="form-item">
@@ -82,7 +84,7 @@
                     <textarea name="comments" id="comments" placeholder="Enter your comments here"></textarea>                
                 </div>
                 </fieldset>
-                <button type="submit">Submit</button>
+                <button type="submit">Submit</button>                    
             </form>
         </main>
         <footer>
