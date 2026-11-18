@@ -48,45 +48,51 @@
                         <input type="tel" name="Phone#" id="Phone#" placeholder="123-456-7890" required pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"><br>
                     </div>
                 </fieldset>
+                <section>
+                    <fieldset>
+                        <legend>Subscription Plan</legend>
+                        <p class="questions">What Subscription Plan?</p>
+                        <div class="sub-grid">
+                            <div class="sub-card">
+                                <input type="radio" name="Subscription" id="planFree" value="Free Plan" required>
+                                <label for="planFree">Free Plan</label>
+                            </div>
+                            <div class="sub-card">
+                                <input type="radio" name="Subscription" id="plan5" value="$5.00 a month" required>
+                                <label for="plan5">$5.00 a month</label>
+                            </div>
+                            <div class="sub-card">
+                                <input type="radio" name="Subscription" id="plan20" value="$20.00 a month" required>
+                                <label for="plan20">$20.00 a month</label>
+                            </div>
+                        </div>
+                        <div class="form-item">
+                            <label>Subscription Addons:</label><br>
+                            <input type="checkbox" name="Addons" id="Adfree" value="Ad Free Experience">
+                            <label for="Adfree">Ad Free Experience +$2.00</label><br>
+                            <input type="checkbox" name="Addons" id="AI" value="AI Assistant">
+                            <label for="AI">AI Assistant +$5.00</label><br>            
+                        </div>                    
+                    </fieldset>
+                </section>
                 <fieldset>
-                    <legend>Subscription Plan</legend>
+                    <legend>Additional Information</legend>
                     <div class="form-item">
-                        <label>What Subscription Plan?</label><br>
-                        <input type="radio" name="Subscription" id="planFree" value="Free Plan" required>
-                        <label for="planFree">Free Plan</label><br>
-
-                        <input type="radio" name="Subscription" id="plan5" value="$5.00 a month" required>
-                        <label for="plan5">$5.00 a month</label><br>
-
-                        <input type="radio" name="Subscription" id="plan20" value="$20.00 a month" required>
-                        <label for="plan20">$20.00 a month</label><br>
+                        <label for="contactmethod">Preferred Contact Method:</label><br>
+                        <select name="contactmethod" id="contactmethod" required>
+                            <option value="Email">Email</option>
+                            <option value="Phone">Phone</option>
+                            <option value="Both">Both</option>                    
+                        </select>
                     </div>
-                <div class="form-item">
-                    <label>Subscription Addons:</label><br>
-                    <input type="checkbox" name="Addons" id="Adfree" value="Ad Free Experience">
-                    <label for="Adfree">Ad Free Experience +$2.00</label><br>
-                    <input type="checkbox" name="Addons" id="AI" value="AI Assistant">
-                    <label for="AI">AI Assistant +$5.00</label><br>            
-                </div>
-            </fieldset>
-            <fieldset>
-                <legend>Additional Information</legend>
-                <div class="form-item">
-                    <label for="contactmethod">Preferred Contact Method:</label><br>
-                    <select name="contactmethod" id="contactmethod" required>
-                        <option value="Email">Email</option>
-                        <option value="Phone">Phone</option>
-                        <option value="Both">Both</option>                    
-                    </select>
-                </div>
-                <div class="form-item">
-                    <label>Additional Comments:</label><br>
-                    <textarea name="comments" id="comments" placeholder="Enter your comments here"></textarea>                
-                </div>
-                </fieldset>
-                <button type="submit">Submit</button>                    
-            </form>
-        </main>
+                    <div class="form-item">
+                        <label>Additional Comments:</label><br>
+                        <textarea name="comments" id="comments" placeholder="Enter your comments here"></textarea>                
+                    </div>
+                    </fieldset>
+                    <button type="submit">Submit</button>                    
+                </form>
+            </main>
         <footer>
         <a href="?theme=silly">Silly mode</a>
         <a href="?">Serious mode</a>

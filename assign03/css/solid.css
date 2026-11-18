@@ -36,6 +36,10 @@ main {
 p{
     font-size: 12px;
 }
+.questions{
+
+    font-size: 16px;
+}
 
 
 h1 {
@@ -68,7 +72,17 @@ input{
     padding: 8px;
     font-size: 14px;
 }
-
+.sub-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+.sub-card{
+    border: 1px solid black;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: #e0e0e0;
+}
 header{
     background-color: #333333;
     position: sticky;
