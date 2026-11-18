@@ -81,7 +81,7 @@ input{
     border: 1px solid black;
     padding: 10px;
     border-radius: 5px;
-    background-color: #e0e0e0;
+    background-color: white;
 }
 header{
     background-color: #333333;
@@ -92,4 +92,11 @@ header{
 }
 .form-item{
     margin-bottom: 15px;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+.sub-card img {
+    width: 20px;
 }
