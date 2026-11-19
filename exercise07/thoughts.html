@@ -23,6 +23,21 @@
                 const isShouting = params.has("shouting");
                 const isStudent = params.has("student");
                 const major = params.get("major");
+                let favorites = params.get("favorite");
+
+                favorites = favorites.trim();
+                let favFood = [];
+                if(favorites.length > 0) {
+                    favFood = favorites.split(",");
+                }
+                let cleanFoods = [];
+                for(let food of favFood) {
+                    food = food.trim();
+                    if(food.length > 0) {
+                        cleanFoods.push(food);
+                    }
+                }
+
 
                 const person = isStudent ? 
                     new Student(fullName, age, termsAccepted, major) :
