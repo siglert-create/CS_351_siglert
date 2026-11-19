@@ -21,8 +21,12 @@
                 let age = params.get("age");                
                 const termsAccepted = params.has("terms");
                 const isShouting = params.has("shouting");
+                const isStudent = params.has("student");
+                const major = params.get("major");
 
-                const person = new Person(fullName, age, termsAccepted);
+                const person = isStudent ? 
+                    new Student(fullName, age, termsAccepted, major) :
+                    new Person(fullName, age, termsAccepted);
               
                 /*
                 // Create person object
@@ -62,8 +66,13 @@
                             termsString = "  Aw man, there goes my retirement.";
                         }
 
+                        const vcnt = util.countVowels(this.person.name);
+                        const vowelString = ` You have ${vcnt} vowels in your name.`
+
                         // Compile final output
-                        let finalString = birthString + ancientString + termsString + renString;
+                        let finalString = birthString + ancientString 
+                                            + termsString + renString
+                                            + vowelString;
                         if(this.isShouting) {
                             finalString = finalString.toUpperCase();
                         }
