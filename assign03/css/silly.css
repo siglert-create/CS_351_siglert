@@ -4,7 +4,7 @@
     box-sizing: border-box;
 }
 body {
-    font-family: "Courier New", monospace;
+    font-family: "Comic Sans MS", cursive;
     background-color: #fff3a3;
     color: #4b0082;
     margin: 0;
@@ -29,4 +29,36 @@ h1, legend {
     .sub-grid{
         grid-template-columns: repeat(3, 1fr);       
     }
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: black;
+    padding: 15px 20px;
+    width: 100%;
+    border-radius: 0;
+}
+.navbar a {
+    text-decoration: none;
+    color: #cc0066;
+    font-weight: bold;
+    margin-right: 15px;
+    font-size: 16px;
+}
+h1 {
+    font-family: Jokerman, fantasy;
+    color: white;
+    margin-bottom: 15px;
+}
+header{
+    background-color: #333333;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    padding: 5px 3px;
+}
+input, label {
+    color: green;
+    font-family: Jokerman, fantasy;
 }
