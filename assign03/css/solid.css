@@ -112,3 +112,6 @@ img {
         grid-template-columns: repeat(3, 1fr);       
     }
 }
+.form-item{
+    margin-top: 15px;
+}
