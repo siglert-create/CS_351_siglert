@@ -31,6 +31,11 @@ h1, legend {
     .sub-grid{
         grid-template-columns: repeat(3, 1fr);       
     }
+    p{
+        font-size: 20px;
+        color:aqua;
+        text-align: center;        
+    }
 }
 .navbar {
     display: flex;
@@ -42,11 +47,11 @@ h1, legend {
     border-radius: 0;
 }
 .navbar a {
-    text-decoration: underline pink;
     color: #cc0066;
     font-weight: bold;
     margin-right: 15px;
     font-size: 16px;
+    text-decoration: none;
 }
 h1 {
     color: white;
@@ -87,4 +92,10 @@ option {
     align-items: center;
     gap: 10px;
 }
-
+fieldset{
+    border: 5px dashed pink;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    background-color: aqua;
+}
