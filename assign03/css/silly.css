@@ -41,10 +41,11 @@ h1, legend {
     display: flex;
     flex-direction: column;
     align-items: center;
-    background-color: black;
+    background-color: aqua;
     padding: 15px 20px;
     width: 100%;
     border-radius: 0;
+    border: 5px dashed red;
 }
 .navbar a {
     color: #cc0066;
@@ -58,7 +59,7 @@ h1 {
     margin-bottom: 15px;
 }
 header{
-    background-color: #333333;
+    background-color: orange;
     position: sticky;
     top: 0;
     z-index: 10;
