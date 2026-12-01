@@ -54,6 +54,10 @@ Demonstrates adding CSS
 
 Experiments with different CSS layouts.
 
+### exercise06
+
+Experiments with basic JavaScript
+
 ### assign01
 
 Created a basic website about Game development with 3 webpages  
