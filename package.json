@@ -27,7 +27,7 @@
     "e06": "serve exercise06",
     "e07": "serve exercise07",
     "e08": "serve exercise08",
-    "a03": "serve assign03"
+    "e09": "node --watch exercise09/server.js"
 
   },
   "dependencies": {
