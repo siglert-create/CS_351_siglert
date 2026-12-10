@@ -66,6 +66,11 @@ Created a basic website about Game development with 3 webpages
 
 Created a basic account website that takes the info from one page to another page
 
+### assign03
+
+Created website with a professional gray design and a silly retro design using bright colors and unusual fonts.
+
+Sources: ChatGPT (silly.css)
 
 ### profexercise01
 

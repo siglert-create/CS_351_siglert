@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Summary</title>
+        <link id="theme" rel="stylesheet" href="css/solid.css"> 
+        <script> 
+        const params = new URLSearchParams(window.location.search); 
+        if (params.get("theme") === "silly") { 
+        document.getElementById("theme").href = "css/silly.css"; 
+} 
+</script>
+    </head>
+    <body>
+        <header>
+            <h1>Account Summary</h1>
+            <nav  class="navbar">
+                <a href="index.html">Home</a>
+                <a href="summary.html">Account</a>
+            </nav>
+        </header>
+        <main>            
+            <p id="useroutput"></p>
+            <p id ="passwardoutput"></p>     
+            <p id="emailoutput"></p>
+            <p id="phoneoutput"></p>
+            <p id="doboutput"></p>
+            <p id="subscriptionoutput"></p>
+            <p id="addonsoutput"></p>
+            <p id="contactmethodoutput"></p>
+            <p id="commentsoutput"></p>
+
+        </main>
+        <script>
+            const formParams = new URLSearchParams(window.location.search);
+            const Username = formParams.get("Username");
+            const password = formParams.get("password");
+            const email = formParams.get("email");
+            const phone = formParams.get("Phone#");
+            const dob = formParams.get("dob");       
+            const Subscription = formParams.get("Subscription");
+            const Addons = formParams.getAll("Addons");
+            if (Addons.length === 0){
+                document.getElementById("addonsoutput").textContent = `Subscription Addons: No options selected`;
+            }
+            else {
+                document.getElementById("addonsoutput").textContent = `Subscription Addons: ${Addons.join(" & ")}`;
+            }
+            const contactmethod = formParams.get("contactmethod");
+            const comments = formParams.get("comments");
+
+            document.getElementById("useroutput").textContent = `Your Name: ${Username}`;
+            document.getElementById("passwardoutput").textContent = `Password: ${password}`;
+            document.getElementById("emailoutput").textContent = `Email: ${email}`;
+            document.getElementById("phoneoutput").textContent = `Phone Number: ${phone}`;
+            document.getElementById("doboutput").textContent = `Date of Birth: ${dob}`;
+            document.getElementById("subscriptionoutput").textContent = `Subscription: ${Subscription}`;
+            document.getElementById("contactmethodoutput").textContent = `Contact Method: ${contactmethod}`;
+            document.getElementById("commentsoutput").textContent = `Comments: ${comments}`;
+
+        </script>
+        <footer>
+            <a href="?theme=silly">Silly mode</a>
+            <a href="?">Serious mode</a>
+        </footer>
+    </body>
+</html>
